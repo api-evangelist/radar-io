@@ -66,7 +66,7 @@
 
 Radar is a geofencing and maps platform that gives developers a unified location infrastructure - forward and reverse geocoding, IP geocoding, address and place autocomplete, place and geofence search, routing (distance, matrix, directions, and route matching), geofence management, device tracking, events, trips, address verification, and map tiles - all under a single api.radar.io/v1 REST interface.
 
-**Areas:** Location · Geocoding · Geofencing · Maps · Routing
+**Areas:** Location · Geocoding · Geofencing · Maps · Routing · Geospatial
 
 ## Radar on APIs.io
 
@@ -140,23 +140,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://radar.com/)
 - [Documentation](https://radar.com/documentation)
+- [Getting started](https://docs.radar.com/geo-compliance/overview)
+- [Pricing](https://radar.com/pricing)
+- [Support](https://radar.com/support)
 - [Blog](https://radar.com/blog)
+- [Trust centre](https://trust.radar.com/)
+- [Terms of service](https://radar.com/terms)
+- [Privacy policy](https://radar.com/privacy)
 - [GitHub](https://github.com/radarlabs)
 
 ## API Evangelist rating
 
-**Kin Score 30.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 47.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 73.2 |
+| Contract quality | 51.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 22.1** — agent-aware
+**Agent readiness 23.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -179,8 +185,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/radar-io/](https://apis.io/providers/radar-io/).
 
